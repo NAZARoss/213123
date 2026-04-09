@@ -1,0 +1,7 @@
+{
+  "name": "hyperx-cloudx-bridge",
+  "version": "0.1.0",
+  "dependencies": [
+    "libusb"
+  ]
+}
